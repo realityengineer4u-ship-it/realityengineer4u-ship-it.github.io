@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T20:31:30Z",
+ "updated": "2026-12-06T07:37:01Z",
  "channel": {
   "videos": "585",
   "joined": "Jan 12, 2018",
   "subscribers": "90.4K",
-  "views": "4,577,369"
+  "views": "4,578,001"
  },
  "videos": [
   {
@@ -13,7 +13,7 @@
     "en": "Why might an engineer with 5 years of experience get rejected in the UAE?!",
     "ar": "ليه مهندس بخبرة 5 سنين ممكن يترفض في الإمارات؟!"
    },
-   "views": 1458,
+   "views": 1460,
    "ago": {
     "en": "1mo ago",
     "ar": "قبل شهر واحد"
@@ -28,7 +28,7 @@
     "en": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك",
     "ar": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك"
    },
-   "views": 1087,
+   "views": 1098,
    "ago": {
     "en": "1mo ago",
     "ar": "قبل شهر واحد"
@@ -55,7 +55,7 @@
   {
    "id": "Nz7O9MDCE6I",
    "title": {
-    "en": "Engineer Accreditation in the UAE 2026 | Are You Actually Certified or Not?!",
+    "en": "تصنيف المهندسين في الإمارات 2026 | إنت معتمد فعلًا ولا لأ؟!",
     "ar": "تصنيف المهندسين في الإمارات 2026 | إنت معتمد فعلًا ولا لأ؟!"
    },
    "views": 1600,
@@ -85,7 +85,7 @@
   {
    "id": "v9TkAL3UaZo",
    "title": {
-    "en": "تعشيش في الخرسانة؟ متقفلهاش بالمونة! المعالجة الصح من موقع في الإمارات",
+    "en": "Honeycombing in Concrete? Don't Just Patch It With Mortar! The Right Way to Repair It From a Site...",
     "ar": "تعشيش في الخرسانة؟ متقفلهاش بالمونة! المعالجة الصح من موقع في الإمارات"
    },
    "views": 422,
@@ -163,7 +163,7 @@
     "en": "ازاي تبدأ بزنس من الصفر بدون فلوس؟ (بعقلية مهندس)",
     "ar": "ازاي تبدأ بزنس من الصفر بدون فلوس؟ (بعقلية مهندس)"
    },
-   "views": 649,
+   "views": 650,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -283,7 +283,7 @@
     "en": "Are Engineering Jobs Going Extinct?! AI in Construction — Who Really Gets Replaced?",
     "ar": "وظيفة المهندس هتنقرض! مستقبل الهندسة مع الذكاء الاصطناعي؟"
    },
-   "views": 841,
+   "views": 842,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -340,7 +340,7 @@
   {
    "id": "iid2gQP7210",
    "title": {
-    "en": "دفعت ٢٠٢٤ والشقة لسه أرض فاضية - الدولة تدخلت..",
+    "en": "Paid in 2024 and the Apartment is Still a Vacant Lot - The State Has Intervened..",
     "ar": "دفعت ٢٠٢٤ والشقة لسه أرض فاضية - الدولة تدخلت.."
    },
    "views": 634,
@@ -470,7 +470,7 @@
    "id": "LqBT4TgxyHA",
    "title": "يعني إيه ISO؟ 🤔 وليه الاسم ده مش اختصار؟! | ISO 9001",
    "published": "2026-11-08T17:22:45+00:00",
-   "views": 883,
+   "views": 885,
    "short": true
   },
   {
@@ -491,14 +491,14 @@
    "id": "qvGzDXW1Hxo",
    "title": "ليه مهندس بخبرة 5 سنين ممكن يترفض في الإمارات؟!",
    "published": "2026-10-23T10:33:48+00:00",
-   "views": 1458,
+   "views": 1460,
    "short": false
   },
   {
    "id": "Hu1Rt16SSCQ",
    "title": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك",
    "published": "2026-10-13T15:38:03+00:00",
-   "views": 1087,
+   "views": 1098,
    "short": false
   },
   {
