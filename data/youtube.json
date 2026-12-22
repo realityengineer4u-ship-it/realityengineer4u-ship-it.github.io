@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T15:27:02Z",
+ "updated": "2026-12-22T00:38:03Z",
  "channel": {
-  "subscribers": "90.4K",
   "joined": "Jan 12, 2018",
+  "views": "4,594,167",
   "videos": "585",
-  "views": "4,594,167"
+  "subscribers": "90.4K"
  },
  "videos": [
   {
@@ -13,7 +13,7 @@
     "en": "Why might an engineer with 5 years of experience get rejected in the UAE?!",
     "ar": "ليه مهندس بخبرة 5 سنين ممكن يترفض في الإمارات؟!"
    },
-   "views": 1543,
+   "views": 1546,
    "ago": {
     "en": "1mo ago",
     "ar": "قبل شهر واحد"
@@ -28,7 +28,7 @@
     "en": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك",
     "ar": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك"
    },
-   "views": 1180,
+   "views": 1182,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -55,7 +55,7 @@
   {
    "id": "Nz7O9MDCE6I",
    "title": {
-    "en": "Engineer Accreditation in the UAE 2026 | Are You Actually Certified or Not?!",
+    "en": "تصنيف المهندسين في الإمارات 2026 | إنت معتمد فعلًا ولا لأ؟!",
     "ar": "تصنيف المهندسين في الإمارات 2026 | إنت معتمد فعلًا ولا لأ؟!"
    },
    "views": 1700,
@@ -73,7 +73,7 @@
     "en": "ازاي تبدأ تجارة ناجحة من الصفر (النموذج العملي)",
     "ar": "ازاي تبدأ تجارة ناجحة من الصفر (النموذج العملي)"
    },
-   "views": 677,
+   "views": 678,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -85,7 +85,7 @@
   {
    "id": "v9TkAL3UaZo",
    "title": {
-    "en": "Honeycombing in Concrete? Don't Just Patch It With Mortar! The Right Way to Repair It From a Site...",
+    "en": "تعشيش في الخرسانة؟ متقفلهاش بالمونة! المعالجة الصح من موقع في الإمارات",
     "ar": "تعشيش في الخرسانة؟ متقفلهاش بالمونة! المعالجة الصح من موقع في الإمارات"
    },
    "views": 431,
@@ -130,7 +130,7 @@
   {
    "id": "Xz-1SdilZsc",
    "title": {
-    "en": "Why Your Salary Disappears at the Start of the Month: The Math Behind It",
+    "en": "ليه مرتبك بيطير أول الشهر؟ حسبتها بالأرقام",
     "ar": "ليه مرتبك بيطير أول الشهر؟ حسبتها بالأرقام"
    },
    "views": 739,
@@ -253,7 +253,7 @@
     "en": "ليه الناس بتبيع بخسارة؟ 3 فخاخ المطور مخبيها عنك - شقق الأوف بلان 2026",
     "ar": "ليه الناس بتبيع بخسارة؟ 3 فخاخ المطور مخبيها عنك - شقق الأوف بلان 2026"
    },
-   "views": 534,
+   "views": 535,
    "ago": {
     "en": "3mo ago",
     "ar": "خلال 3 أشهر"
@@ -265,7 +265,7 @@
   {
    "id": "O9MrmPKP5C0",
    "title": {
-    "en": "التصالح في مخالفات البناء 2026: إيصال جدية التصالح ما بيحميش شقتك! (آخر موعد 5 نوفمبر)",
+    "en": "Building Violation Reconciliation 2026: Your Deposit Receipt Won't Save Your Apartment! (Deadline...",
     "ar": "التصالح في مخالفات البناء 2026: إيصال جدية التصالح ما بيحميش شقتك! (آخر موعد 5 نوفمبر)"
    },
    "views": 1500,
@@ -400,7 +400,7 @@
   {
    "id": "TdOGz1JIyXE",
    "title": {
-    "en": "أحذر قبل معادلة شهادة التخرج في الإمارات.. اعرف المعلومة دي! 🇦🇪",
+    "en": "Beware Before Equivalating Your Degree in the UAE.. Know This! 🇦🇪",
     "ar": "أحذر قبل معادلة شهادة التخرج في الإمارات.. اعرف المعلومة دي! 🇦🇪"
    },
    "views": 3600,
@@ -430,7 +430,7 @@
   {
    "id": "kgsOfc2qfbE",
    "title": {
-    "en": " لازم تعرف مسميات الموقع دي | مهندس في الإمارات؟",
+    "en": "Must-Know Construction Terminology | Engineer in the UAE?",
     "ar": " لازم تعرف مسميات الموقع دي | مهندس في الإمارات؟"
    },
    "views": 1100,
@@ -470,14 +470,14 @@
    "id": "LqBT4TgxyHA",
    "title": "يعني إيه ISO؟ 🤔 وليه الاسم ده مش اختصار؟! | ISO 9001",
    "published": "2026-11-08T17:22:45+00:00",
-   "views": 957,
+   "views": 958,
    "short": true
   },
   {
    "id": "42aEF9YrdFQ",
    "title": "PDCA Cycle 🔄 | سر التحسين المستمر في نظام ISO 9001",
    "published": "2026-11-01T08:50:44+00:00",
-   "views": 1274,
+   "views": 1275,
    "short": true
   },
   {
@@ -491,14 +491,14 @@
    "id": "qvGzDXW1Hxo",
    "title": "ليه مهندس بخبرة 5 سنين ممكن يترفض في الإمارات؟!",
    "published": "2026-10-23T10:33:48+00:00",
-   "views": 1543,
+   "views": 1546,
    "short": false
   },
   {
    "id": "Hu1Rt16SSCQ",
    "title": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك",
    "published": "2026-10-13T15:38:03+00:00",
-   "views": 1180,
+   "views": 1182,
    "short": false
   },
   {
@@ -554,7 +554,7 @@
    "id": "VstnVqaJytU",
    "title": "مشروع ب 10000 جنيه؟ أخطر حاجة تعملها تشتري بضاعة الأول",
    "published": "2026-10-11T00:21:04+00:00",
-   "views": 1300,
+   "views": 1302,
    "short": true
   },
   {
