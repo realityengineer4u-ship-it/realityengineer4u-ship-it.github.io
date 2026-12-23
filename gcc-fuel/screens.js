@@ -73,7 +73,7 @@ function draw() {
   <div class="pad3">${['1', '2', '3', '4', '5', '6', '7', '8', '9', '.', '0', 'del'].map(k => `<button data-key="${k}" aria-label="${k === 'del' ? 'Delete' : k === '.' ? 'Point' : k}">${k === 'del' ? ic('del') : k}</button>`).join('')}</div>
   <div class="two2"><button data-pmore aria-expanded="${Q.more}">Details</button><button class="go" id="pgo" data-pnext></button></div>
   <div id="pmore"${Q.more ? '' : ' hidden'} class="form"><label>Time filled<input type="time" data-pf="at_time" value="${Q.at_time}"></label>${Z.length > 1 ? `<label>Zone<select data-pf="zone">${(Z.includes(Q.zone) ? Z : [Q.zone, ...Z]).map(z => opt(z, z, Q.zone)).join('')}</select></label>` : ''}<label>Stage<input data-pf="stage" maxlength="60" value="${esc(Q.stage)}"></label><label>Plot<input data-pf="plot" maxlength="60" value="${esc(Q.plot)}"></label><label class="w">Note<input data-pf="note" maxlength="300" value="${esc(Q.note)}"></label><label class="ck w"><input type="checkbox" data-pf="reset"${Q.reset ? ' checked' : ''}>The meter was changed</label></div></div>`);
-  $('#dlg').className = 'sheet dark'; Q.b = b; Q.km = km; Q.no = no; paint();
+  $('#dlg').className = 'sheet dark'; Q.b = b; Q.km = km; Q.no = no; paint(); const f0 = $('#ro-' + Q.k); if (f0) f0.focus({ preventScroll: true });
 }
 function paint() {
   const u = D.M.units.find(x => x.id === Q.id), show = (k, l, h) => { const e = $('#ro-' + k); if (!e) return; const v = Q[k]; e.className = Q.k === k ? 'sel' : ''; e.setAttribute('aria-label', `${l}: ${v || 'empty'}`); e.innerHTML = `<span>${l}</span><b${v.length > 7 ? ' class="sm"' : ''}>${v || '<em>0</em>'}</b><small>${h}</small>`; };
