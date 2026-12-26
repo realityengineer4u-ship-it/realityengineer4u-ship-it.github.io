@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T13:07:09Z",
+ "updated": "2026-12-26T21:51:41Z",
  "channel": {
-  "joined": "Jan 12, 2018",
+  "views": "4,599,064",
   "subscribers": "90.5K",
-  "videos": "585",
-  "views": "4,598,665"
+  "joined": "Jan 12, 2018",
+  "videos": "585"
  },
  "videos": [
   {
@@ -13,7 +13,7 @@
     "en": "Why might an engineer with 5 years of experience get rejected in the UAE?!",
     "ar": "ليه مهندس بخبرة 5 سنين ممكن يترفض في الإمارات؟!"
    },
-   "views": 1568,
+   "views": 1572,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -28,7 +28,7 @@
     "en": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك",
     "ar": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك"
    },
-   "views": 1208,
+   "views": 1210,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -73,7 +73,7 @@
     "en": "ازاي تبدأ تجارة ناجحة من الصفر (النموذج العملي)",
     "ar": "ازاي تبدأ تجارة ناجحة من الصفر (النموذج العملي)"
    },
-   "views": 691,
+   "views": 696,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -85,7 +85,7 @@
   {
    "id": "v9TkAL3UaZo",
    "title": {
-    "en": "Honeycombing in Concrete? Don't Just Patch It With Mortar! The Right Way to Repair It From a Site...",
+    "en": "تعشيش في الخرسانة؟ متقفلهاش بالمونة! المعالجة الصح من موقع في الإمارات",
     "ar": "تعشيش في الخرسانة؟ متقفلهاش بالمونة! المعالجة الصح من موقع في الإمارات"
    },
    "views": 437,
@@ -100,7 +100,7 @@
   {
    "id": "i295i-WBI0c",
    "title": {
-    "en": "The Hidden Bill",
+    "en": "احذر رسوم الصيانة في دبي: 3 حيل تاكل أرباح عقارك",
     "ar": "احذر رسوم الصيانة في دبي: 3 حيل تاكل أرباح عقارك"
    },
    "views": 570,
@@ -130,7 +130,7 @@
   {
    "id": "Xz-1SdilZsc",
    "title": {
-    "en": "Why Your Salary Disappears at the Start of the Month: The Math Behind It",
+    "en": "ليه مرتبك بيطير أول الشهر؟ حسبتها بالأرقام",
     "ar": "ليه مرتبك بيطير أول الشهر؟ حسبتها بالأرقام"
    },
    "views": 739,
@@ -163,7 +163,7 @@
     "en": "ازاي تبدأ بزنس من الصفر بدون فلوس؟ (بعقلية مهندس)",
     "ar": "ازاي تبدأ بزنس من الصفر بدون فلوس؟ (بعقلية مهندس)"
    },
-   "views": 662,
+   "views": 663,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -190,7 +190,7 @@
   {
    "id": "zmOLOjq2jMU",
    "title": {
-    "en": "The One Mistake That Leaves Expats Broke After Years of Hard Work",
+    "en": "غلطة واحدة بتخلي المغترب يرجع مفلس بعد سنين تعب",
     "ar": "غلطة واحدة بتخلي المغترب يرجع مفلس بعد سنين تعب"
    },
    "views": 647,
@@ -340,7 +340,7 @@
   {
    "id": "iid2gQP7210",
    "title": {
-    "en": "Paid in 2024 and the Apartment is Still a Vacant Lot - The State Has Intervened..",
+    "en": "دفعت ٢٠٢٤ والشقة لسه أرض فاضية - الدولة تدخلت..",
     "ar": "دفعت ٢٠٢٤ والشقة لسه أرض فاضية - الدولة تدخلت.."
    },
    "views": 635,
@@ -388,7 +388,7 @@
     "en": "Degree Equivalency in the UAE | Step-by-Step Guide to Submitting an Application",
     "ar": "معادلة شهادة التخرج في الإمارات | طريقة تقديم طلب المعادلة خطوة بخطوة"
    },
-   "views": 5600,
+   "views": 5700,
    "ago": {
     "en": "5mo ago",
     "ar": "خلال 5 أشهر"
@@ -400,7 +400,7 @@
   {
    "id": "TdOGz1JIyXE",
    "title": {
-    "en": "أحذر قبل معادلة شهادة التخرج في الإمارات.. اعرف المعلومة دي! 🇦🇪",
+    "en": "Beware Before Equivalating Your Degree in the UAE.. Know This! 🇦🇪",
     "ar": "أحذر قبل معادلة شهادة التخرج في الإمارات.. اعرف المعلومة دي! 🇦🇪"
    },
    "views": 3700,
@@ -470,7 +470,7 @@
    "id": "LqBT4TgxyHA",
    "title": "يعني إيه ISO؟ 🤔 وليه الاسم ده مش اختصار؟! | ISO 9001",
    "published": "2026-11-08T17:22:45+00:00",
-   "views": 974,
+   "views": 977,
    "short": true
   },
   {
@@ -491,14 +491,14 @@
    "id": "qvGzDXW1Hxo",
    "title": "ليه مهندس بخبرة 5 سنين ممكن يترفض في الإمارات؟!",
    "published": "2026-10-23T10:33:48+00:00",
-   "views": 1568,
+   "views": 1572,
    "short": false
   },
   {
    "id": "Hu1Rt16SSCQ",
    "title": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك",
    "published": "2026-10-13T15:38:03+00:00",
-   "views": 1208,
+   "views": 1210,
    "short": false
   },
   {
@@ -519,7 +519,7 @@
    "id": "VCr9HJOewUQ",
    "title": "الكاش باك أكبر كذبة؟ الكريدت كارد زي المشرط في إيد الجراح",
    "published": "2026-10-11T03:21:26+00:00",
-   "views": 1113,
+   "views": 1115,
    "short": true
   },
   {
@@ -554,7 +554,7 @@
    "id": "VstnVqaJytU",
    "title": "مشروع ب 10000 جنيه؟ أخطر حاجة تعملها تشتري بضاعة الأول",
    "published": "2026-10-11T00:21:04+00:00",
-   "views": 1302,
+   "views": 1304,
    "short": true
   },
   {
