@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T07:10:41Z",
+ "updated": "2026-12-29T19:59:17Z",
  "channel": {
+  "subscribers": "90.5K",
   "videos": "585",
-  "views": "4,601,704",
   "joined": "Jan 12, 2018",
-  "subscribers": "90.5K"
+  "views": "4,602,040"
  },
  "videos": [
   {
@@ -13,7 +13,7 @@
     "en": "Why might an engineer with 5 years of experience get rejected in the UAE?!",
     "ar": "ليه مهندس بخبرة 5 سنين ممكن يترفض في الإمارات؟!"
    },
-   "views": 1590,
+   "views": 1597,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -28,7 +28,7 @@
     "en": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك",
     "ar": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك"
    },
-   "views": 1223,
+   "views": 1230,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -40,7 +40,7 @@
   {
    "id": "RBmrB7epBZI",
    "title": {
-    "en": "Cash or Installments? An Apartment Worth 5 Million, but You Only Pay 3.2 Million?",
+    "en": "كاش ولا تقسيط؟ شقة بـ 5 مليون هتدفع فيها 3.2 مليون بس؟",
     "ar": "كاش ولا تقسيط؟ شقة بـ 5 مليون هتدفع فيها 3.2 مليون بس؟"
    },
    "views": 1200,
@@ -73,7 +73,7 @@
     "en": "ازاي تبدأ تجارة ناجحة من الصفر (النموذج العملي)",
     "ar": "ازاي تبدأ تجارة ناجحة من الصفر (النموذج العملي)"
    },
-   "views": 697,
+   "views": 700,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -85,7 +85,7 @@
   {
    "id": "v9TkAL3UaZo",
    "title": {
-    "en": "Honeycombing in Concrete? Don't Just Patch It With Mortar! The Right Way to Repair It From a Site...",
+    "en": "تعشيش في الخرسانة؟ متقفلهاش بالمونة! المعالجة الصح من موقع في الإمارات",
     "ar": "تعشيش في الخرسانة؟ متقفلهاش بالمونة! المعالجة الصح من موقع في الإمارات"
    },
    "views": 439,
@@ -165,8 +165,8 @@
    },
    "views": 665,
    "ago": {
-    "en": "2mo ago",
-    "ar": "قبل شهرين"
+    "en": "3mo ago",
+    "ar": "خلال 3 أشهر"
    },
    "published": null,
    "duration": "9:40",
@@ -190,10 +190,10 @@
   {
    "id": "zmOLOjq2jMU",
    "title": {
-    "en": "The One Mistake That Leaves Expats Broke After Years of Hard Work",
+    "en": "غلطة واحدة بتخلي المغترب يرجع مفلس بعد سنين تعب",
     "ar": "غلطة واحدة بتخلي المغترب يرجع مفلس بعد سنين تعب"
    },
-   "views": 649,
+   "views": 650,
    "ago": {
     "en": "3mo ago",
     "ar": "خلال 3 أشهر"
@@ -265,7 +265,7 @@
   {
    "id": "O9MrmPKP5C0",
    "title": {
-    "en": "Building Violation Reconciliation 2026: Your Deposit Receipt Won't Save Your Apartment! (Deadline...",
+    "en": "التصالح في مخالفات البناء 2026: إيصال جدية التصالح ما بيحميش شقتك! (آخر موعد 5 نوفمبر)",
     "ar": "التصالح في مخالفات البناء 2026: إيصال جدية التصالح ما بيحميش شقتك! (آخر موعد 5 نوفمبر)"
    },
    "views": 1600,
@@ -373,7 +373,7 @@
     "en": "إياك تشطب شقتك أو تبني بيتك قبل ما تعرف الـ 7 أفخاخ دي! كوارث المقاولات",
     "ar": "إياك تشطب شقتك أو تبني بيتك قبل ما تعرف الـ 7 أفخاخ دي! كوارث المقاولات"
    },
-   "views": 982,
+   "views": 990,
    "ago": {
     "en": "3mo ago",
     "ar": "خلال 3 أشهر"
@@ -470,14 +470,14 @@
    "id": "LqBT4TgxyHA",
    "title": "يعني إيه ISO؟ 🤔 وليه الاسم ده مش اختصار؟! | ISO 9001",
    "published": "2026-11-08T17:22:45+00:00",
-   "views": 997,
+   "views": 998,
    "short": true
   },
   {
    "id": "42aEF9YrdFQ",
    "title": "PDCA Cycle 🔄 | سر التحسين المستمر في نظام ISO 9001",
    "published": "2026-11-01T08:50:44+00:00",
-   "views": 1285,
+   "views": 1287,
    "short": true
   },
   {
@@ -491,14 +491,14 @@
    "id": "qvGzDXW1Hxo",
    "title": "ليه مهندس بخبرة 5 سنين ممكن يترفض في الإمارات؟!",
    "published": "2026-10-23T10:33:48+00:00",
-   "views": 1593,
+   "views": 1597,
    "short": false
   },
   {
    "id": "Hu1Rt16SSCQ",
    "title": "أشتري دهب دلوقتي ولا أستنى؟ الطريقة اللي تغيّر حساباتك",
    "published": "2026-10-13T15:38:03+00:00",
-   "views": 1229,
+   "views": 1230,
    "short": false
   },
   {
