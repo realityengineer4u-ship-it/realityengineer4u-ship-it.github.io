@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T19:59:17Z",
+ "updated": "2026-12-30T06:33:18Z",
  "channel": {
-  "subscribers": "90.5K",
   "videos": "585",
-  "joined": "Jan 12, 2018",
-  "views": "4,602,040"
+  "views": "4,602,685",
+  "subscribers": "90.5K",
+  "joined": "Jan 12, 2018"
  },
  "videos": [
   {
    "id": "qvGzDXW1Hxo",
    "title": {
-    "en": "Why might an engineer with 5 years of experience get rejected in the UAE?!",
+    "en": "ليه مهندس بخبرة 5 سنين ممكن يترفض في الإمارات؟!",
     "ar": "ليه مهندس بخبرة 5 سنين ممكن يترفض في الإمارات؟!"
    },
    "views": 1597,
@@ -73,7 +73,7 @@
     "en": "ازاي تبدأ تجارة ناجحة من الصفر (النموذج العملي)",
     "ar": "ازاي تبدأ تجارة ناجحة من الصفر (النموذج العملي)"
    },
-   "views": 700,
+   "views": 701,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -385,7 +385,7 @@
   {
    "id": "rJ8z7pi3cbM",
    "title": {
-    "en": "Degree Equivalency in the UAE | Step-by-Step Guide to Submitting an Application",
+    "en": "معادلة شهادة التخرج في الإمارات | طريقة تقديم طلب المعادلة خطوة بخطوة",
     "ar": "معادلة شهادة التخرج في الإمارات | طريقة تقديم طلب المعادلة خطوة بخطوة"
    },
    "views": 5700,
@@ -400,7 +400,7 @@
   {
    "id": "TdOGz1JIyXE",
    "title": {
-    "en": "Beware Before Equivalating Your Degree in the UAE.. Know This! 🇦🇪",
+    "en": "أحذر قبل معادلة شهادة التخرج في الإمارات.. اعرف المعلومة دي! 🇦🇪",
     "ar": "أحذر قبل معادلة شهادة التخرج في الإمارات.. اعرف المعلومة دي! 🇦🇪"
    },
    "views": 3700,
@@ -430,7 +430,7 @@
   {
    "id": "kgsOfc2qfbE",
    "title": {
-    "en": "Must-Know Construction Terminology | Engineer in the UAE?",
+    "en": " لازم تعرف مسميات الموقع دي | مهندس في الإمارات؟",
     "ar": " لازم تعرف مسميات الموقع دي | مهندس في الإمارات؟"
    },
    "views": 1200,
