@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T19:34:17Z",
+ "updated": "2026-12-31T06:25:48Z",
  "channel": {
-  "joined": "Jan 12, 2018",
   "subscribers": "90.5K",
-  "views": "4,603,011",
-  "videos": "585"
+  "views": "4,603,491",
+  "videos": "585",
+  "joined": "Jan 12, 2018"
  },
  "videos": [
   {
@@ -40,7 +40,7 @@
   {
    "id": "RBmrB7epBZI",
    "title": {
-    "en": "Cash or Installments? An Apartment Worth 5 Million, but You Only Pay 3.2 Million?",
+    "en": "كاش ولا تقسيط؟ شقة بـ 5 مليون هتدفع فيها 3.2 مليون بس؟",
     "ar": "كاش ولا تقسيط؟ شقة بـ 5 مليون هتدفع فيها 3.2 مليون بس؟"
    },
    "views": 1200,
@@ -73,7 +73,7 @@
     "en": "ازاي تبدأ تجارة ناجحة من الصفر (النموذج العملي)",
     "ar": "ازاي تبدأ تجارة ناجحة من الصفر (النموذج العملي)"
    },
-   "views": 705,
+   "views": 706,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -100,10 +100,10 @@
   {
    "id": "i295i-WBI0c",
    "title": {
-    "en": "The Hidden Bill",
+    "en": "احذر رسوم الصيانة في دبي: 3 حيل تاكل أرباح عقارك",
     "ar": "احذر رسوم الصيانة في دبي: 3 حيل تاكل أرباح عقارك"
    },
-   "views": 571,
+   "views": 572,
    "ago": {
     "en": "2mo ago",
     "ar": "قبل شهرين"
@@ -130,7 +130,7 @@
   {
    "id": "Xz-1SdilZsc",
    "title": {
-    "en": "Why Your Salary Disappears at the Start of the Month: The Math Behind It",
+    "en": "ليه مرتبك بيطير أول الشهر؟ حسبتها بالأرقام",
     "ar": "ليه مرتبك بيطير أول الشهر؟ حسبتها بالأرقام"
    },
    "views": 739,
@@ -190,7 +190,7 @@
   {
    "id": "zmOLOjq2jMU",
    "title": {
-    "en": "The One Mistake That Leaves Expats Broke After Years of Hard Work",
+    "en": "غلطة واحدة بتخلي المغترب يرجع مفلس بعد سنين تعب",
     "ar": "غلطة واحدة بتخلي المغترب يرجع مفلس بعد سنين تعب"
    },
    "views": 650,
@@ -265,7 +265,7 @@
   {
    "id": "O9MrmPKP5C0",
    "title": {
-    "en": "Building Violation Reconciliation 2026: Your Deposit Receipt Won't Save Your Apartment! (Deadline...",
+    "en": "التصالح في مخالفات البناء 2026: إيصال جدية التصالح ما بيحميش شقتك! (آخر موعد 5 نوفمبر)",
     "ar": "التصالح في مخالفات البناء 2026: إيصال جدية التصالح ما بيحميش شقتك! (آخر موعد 5 نوفمبر)"
    },
    "views": 1600,
@@ -448,7 +448,7 @@
     "en": "Carpentry Work for Foundations in the UAE 2026 | Essential Handover Tips for Every Engineer",
     "ar": "أعمال النجارة للقواعد في الإمارات 2026 | نصائح استلام مهمة لكل مهندس"
    },
-   "views": 631,
+   "views": 632,
    "ago": {
     "en": "9mo ago",
     "ar": "خلال 9 أشهر"
